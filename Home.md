@@ -3,7 +3,7 @@ emp_id, emp_name, salary, dept
 
 1. Write the SQL query to get department wise average salary.
 
-**Ans - **SELECT dept, AVG(salary) FROM Employee GROUP BY dept;
+**Ans -** SELECT dept, AVG(salary) FROM Employee GROUP BY dept;
 
 2. Write the SQL query to get name of those employees who have maximum salaries in their department.
 
